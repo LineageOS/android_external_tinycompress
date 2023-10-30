@@ -31,6 +31,9 @@ cc_library_shared {
     ] + select(soong_config_variable("qtiaudio", "feature_extended_compress_format"), {
         "true": ["-DENABLE_EXTENDED_COMPRESS_FORMAT"],
         default: [],
+    }) + select(soong_config_variable("qtiaudio", "target_loop_compress_read"), {
+        "true": ["-DLOOP_COMPRESS_READ"],
+        default: [],
     }),
     export_include_dirs: ["include"],
     srcs: [
