@@ -33,6 +33,23 @@
       "message": "needs V+ vote",
       "revId": "495893e34059fe9ed7465c8bad4a4f6a26a7dd80",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5736eb8a_81e9e71e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36084
+      },
+      "writtenOn": "2026-12-09T04:35:39Z",
+      "side": 1,
+      "message": "Verified on veux and violet",
+      "revId": "495893e34059fe9ed7465c8bad4a4f6a26a7dd80",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
