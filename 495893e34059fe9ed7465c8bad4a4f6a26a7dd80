@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "899ebd7e_450d5bec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-09T03:56:18Z",
+      "side": 1,
+      "message": "Seems to fix voice search on apps like YT on legacy devices as asked, might need to be checked on all legacy platforms prior to merges",
+      "revId": "495893e34059fe9ed7465c8bad4a4f6a26a7dd80",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
